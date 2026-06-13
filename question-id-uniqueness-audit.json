@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-05-05T12:47:28.959Z",
+  "source": "src/data/seedData.ts",
+  "total": 19043,
+  "unique": 19043,
+  "duplicates": 0,
+  "duplicateIdCount": 0,
+  "crossLessonCount": 0,
+  "crossGradeCount": 0,
+  "gradeCounts": {
+    "0": 132,
+    "1": 3278,
+    "2": 3259,
+    "3": 3786,
+    "4": 4323,
+    "5": 4265
+  },
+  "duplicateSamples": [],
+  "crossLessonSamples": [],
+  "crossGradeSamples": []
+}

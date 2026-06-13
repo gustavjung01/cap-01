@@ -1,0 +1,67 @@
+node_modules/
+dist/
+release/
+*.db
+.DS_Store
+backups/
+.env.local
+.env.*.local
+release-noibo/
+.electron-dev.log
+.social-dev.log
+.vite-dev.log
+.tmp-question-scan.js
+.tmp-question-scan-v2.js
+*.asar
+backend/secrets/
+backend/secrets/*.json
+public/audio/tts/assets/
+public/audio/tts/**/*.zip
+public/audio/tts/**/*.wav
+desktop-acceptance-report-latest.json
+.audit-userdata-*/
+release2/
+release3/
+public/tts-static-pack/by-grade/*.zip
+desktop-acceptance-report*.json
+acceptance-audit-report*.json
+runtime-audit*.json
+audio-packs/
+*.mp3
+
+.vercel
+
+# R2 local env/secrets
+.env.r2
+.env*.local
+
+# External scratch audio workspace (never commit)
+hhk-tts-audio/
+F:/1_A_Disk_D/Khương Bình/hhk-tts-audio/
+
+.vercel
+
+# Additional generated TTS artifacts and secrets
+.env*
+.env.r2
+*.wav
+*.m4a
+*.ogg
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+.log
+.vercel/
+.vercel/output/
+backend/.vercel/
+audio/tts/generated/
+public/audio/tts/assets/**/*.mp3
+public/audio/tts/packs/**/*.zip
+public/audio/tts/packs/**/*.mp3
+acceptance-audit-report-*.json
+desktop-acceptance-report-*.json
+
+# Key/secret docs - never commit
+keys.md
+docs/keys.md
